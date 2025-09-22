@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --padding-left: 8%;
+    --padding-right: 8%;
+    --color-text: #FFFFFF;
+    --color-portfolio: #FF0C4C;
+    --background-color: #111314;
+    --text-color: #A65C99;
+    --padding-top: 1.8rem;
+    --font-text: 18px;
+}
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Work Sans", sans-serif;
+}
+
+#home {
+    width: 100%;
+    height: 100vb;
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+#home .logo h1 span {
+    color: var(--color-portfolio);
+}
+
+#home header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+    padding-top: var(--padding-top);
+    color: var(--color-text);
+    background-color: var(--background-color);
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    box-shadow: 0px 14px 8px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
+
+
+#home header nav ul li {
+    display: inline-block;
+    padding: 0rem 1.2rem;
+
+}
+
+
+
+#home header nav ul a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: var(--font-text);
+    transition: 0.6s;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+#home header nav ul a:hover {
+    border-bottom: 1px solid var(--color-portfolio);
+    padding-bottom: 10px;
+}
+
+.contanion {
+    padding-top: 80px;
+    flex-grow: 1;
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.contanion .text_contanion {
+    position: relative;
+    bottom: 70px;
+}
+
+.contanion .text_contanion h4 {
+    font-size: var(--font-text);
+    color: var(--text-color);
+
+}
+
+.contanion .text_contanion h1 {
+    color: var(--color-text);
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+.contanion .text_contanion span {
+    color: var(--color-portfolio);
+}
+
+.contanion .text_contanion h3 {
+    color: var(--color-text);
+    margin-bottom: 50px;
+}
+
+.contanion .text_contanion a {
+    background-color: var(--color-portfolio);
+    padding: 10px 25px;
+    color: var(--color-text);
+    text-transform: uppercase;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    border-radius: 15px;
+    transition: 0.6s;
+
+
+}
+
+.contanion .text_contanion a:hover {
+    background-color: transparent;
+
+}
+
+.icons {
+    margin-top: 30px;
+
+}
+
+.contanion .text_contanion .icons i {
+    font-size: 25px;
+    color: var(--color-text);
+    padding: 0% 20px;
+    transition: 0.6s;
+
+}
+
+.contanion .text_contanion .icons i:hover {
+    color: var(--color-portfolio);
+    transform: scale(1.2);
+}
+
+.contanion .contion_img .pic:hover {
+    bottom: 160px;
+    right: 160px;
+}
+
+.contion_img .pic {
+    position: absolute;
+    bottom: 150px;
+    right: 180px;
+    transition: 0.8s;
+    width: 350px;
+    margin-bottom: 90px;
+}
+
+.contanion .pic:hover {
+    transform: scale(1.1);
+
+}
+
+.contanion .shap {
+    width: 600px;
+    transition: 1s;
+
+
+}
+
+
+#services {
+    background-color: var(--background-color);
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+    margin-bottom: 30px;
+    padding-bottom: 40px;
+    height: 100vh;
+    width: 100%;
+
+
+}
+
+.section_card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+   
+    
+}
+
+.section_card .cart {
+    width: 300px;
+    height: 470px;
+    background-color: rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 14px 8px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    margin: 0% 10px;
+    border-radius: 15px;
+    color: var(--color-text);
+    transition: 0.5s;
+
+}
+
+
+.section_card .cart img {
+    width: 200px;
+    border-radius: 50%;
+
+}
+
+.section_card .cart h1 {
+    color: var(--color-portfolio);
+}
+
+.section_card .cart {
+    line-height: 32px;
+}
+
+.section_card .cart:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.texts {
+    text-align: center;
+    font-size: 28px;
+    text-transform: uppercase;
+    color: var(--color-portfolio);
+
+
+}
+
+#skllis {
+    height: 100vh;
+    width: 100%;
+
+
+}
+
+#skllis h1 {
+    text-align: center;
+    font-size: 60px;
+    text-transform: uppercase;
+}
+
+#skllis h1 span {
+    color: var(--color-portfolio);
+}
+
+#skllis .cart_skllis {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+#skllis .card {
+    background-color: var(--background-color);
+    padding: 15px 20px;
+    border-radius: 15px;
+    transition: 0.5s;
+    box-shadow: 0px 14px 8px rgba(0, 0, 0, 0.8);
+}
+
+#skllis .cart_skllis h2 {
+    color: var(--color-portfolio);
+}
+
+#skllis .cart_skllis .card:hover {
+    transform: scale(1.2);
+}
+
+#portfolio {
+    margin-top: 300px;
+}
+
+.pro_text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--background-color);
+    padding: 100px;
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+}
+
+.pro_text img {
+    width: 300px;
+}
+
+.pro_text .cart_pro {
+    padding: 20px;
+    background-color: var(--background-color);
+    box-shadow: 0px 14px 8px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    transition: 0.5s;
+
+}
+
+.pro_text .cart_pro:hover {
+    transform: scale(1.2);
+}
+
+#portfolio h1 {
+    background-color: var(--background-color);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-text);
+    text-transform: uppercase;
+    margin-bottom: 0%;
+}
+
+#portfolio h1 span {
+    color: var(--color-portfolio);
+}
+
+.pro_text_button .cart_pro {
+    padding: 20px;
+    background-color: var(--background-color);
+    box-shadow: 0px 14px 8px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.pro_text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--background-color);
+    padding: 50px;
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+}
+
+.pro_text_button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--background-color);
+    padding-left: var(--padding-left);
+    padding-right: var(--padding-right);
+}
+
+.pro_text_button img {
+    width: 300px;
+}
+
+.pro_text_button .cart_pro {
+    padding: 20px;
+    background-color: var(--background-color);
+    box-shadow: 0px 14px 8px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    transition: 0.5s;
+
+}
+
+.pro_text_button .cart_pro:hover {
+    transform: scale(1.2);
+}
+
+footer {
+    text-align: center;
+    background-color: var(--background-color);
+
+}
+
+footer h3 {
+    color: var(--text-color);
+    padding-bottom: 10px;
+}
+
+
+/* STart Media Mobile */
+@media (max-width:570px) {
+
+    :root {
+        --padding-left-mobile: 2%;
+        --padding-right-mobile: 2%;
+    }
+
+    #home header {
+        flex-direction: column;
+        padding-left: var(--padding-left-mobile);
+        padding-right: var(--padding-right-mobile);
+
+    }
+
+    .contanion {
+        text-align: center;
+        margin-bottom: 80px;
+    }
+
+    .contanion .text_contanion {
+        position: relative;
+        bottom: 20px;
+    }
+
+    .contanion .text_contanion h3 {
+        margin-bottom: 60px;
+    }
+
+    .contanion .text_contanion .icons i {
+        font-size: 30px;
+        padding: 0%;
+
+
+    }
+
+    .contanion .logo {
+        font-size: 500px;
+        padding-bottom: 15px;
+    }
+
+    .contanion .text_contanion h1 {
+        font-size: 50px;
+    }
+
+    .contanion .text_contanion .icons {
+        padding-top: 50px;
+    }
+
+    #home header nav {
+        position: fixed;
+        top: 0%;
+        left: 05;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--background-color);
+        display: none;
+    }
+
+
+
+
+    #home header nav ul li {
+        display: block;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 40px;
+
+    }
+
+    #home .contanion .contion_img {
+        display: none;
+    }
+
+    #services {
+        text-align: center;
+    }
+
+    .section_card {
+        display: block;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--background-color);
+         height: 100vh;
+    }
+
+    .section_card .cart {
+        width: 320px;
+        height: 450px;
+        margin-bottom: 10px;
+    }
+
+
+}
+
+/* End Media Mobile  */
